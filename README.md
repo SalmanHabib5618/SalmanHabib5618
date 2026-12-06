@@ -1,0 +1,11 @@
+# Hi there, I'm Salman Khan 👋
+
+### 🚀 Aspiring Developer | Tech Enthusiast
+
+- 🌱 Currently learning: **Git, GitHub & Software Development**
+- 🎓 Certified in: **Git & GitHub Essentials Workshop by Tech IT Community**
+- 💬 Ask me about: **Version Control, VS Code & Collaborative Workflows**
+- 📫 Reach me at: **Email:sh7788059@gmail.com**,**LinkedIN:https://linkedin.com/salman-khan-35b39a3a9**
+
+---
+*Empowering through skills — Tech IT Community 💙💚*
