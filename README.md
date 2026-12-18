@@ -1,7 +1,7 @@
 
 # Hi there, I'm Salman Khan 👋
 
-### 🚀 Aspiring Developer | Tech Enthusiast
+### 🚀 Aspiring AI Engineer | Tech Enthusiast
 
 - 🌱 Currently learning: **Git, GitHub & Software Development**
 - 🎓 Certified in: **Git & GitHub Essentials Workshop by Tech IT Community**
